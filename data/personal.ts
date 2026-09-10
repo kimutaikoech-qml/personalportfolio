@@ -4,6 +4,7 @@ export const personal = {
   email: "koechkim.kelvin@gmail.com",
   github: "",
   linkedin: "",
+  profileImage: "/images/profile.jpeg",
   description:
     "I'm building my foundation in machine learning, artificial intelligence, and software engineering while working toward becoming a Machine Learning Engineer.",
   about:
